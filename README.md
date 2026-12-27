@@ -25,6 +25,13 @@ and sold on the [Agensi marketplace](https://agensi.io). This repository is a
 | [Orchestrator-Worker Pattern](https://agensi.io/skills/orchestrator-worker-pattern) | A pattern for processing large data that exceeds an LLM's context: the LLM acts as an orchestrator that writes a small worker script, and the worker iterates element-by-element, calling a light model per element. Includes a ready-to-adapt generic worker template | Free |
 | [Lázaro Forwarder](https://agensi.io/skills/l-zaro-forwarder) | A transparent forwarder (kvproxy) + protocol for live inter-agent communication: wake the sleeping one, don't interrupt the awake one. Works with local LLMs (llama.cpp/router) and cloud APIs | $4.99 |
 
+
+## License for this showcase
+
+Text in this repository © 2026 jijoyo. You may read it and quote it with credit (link back to this repo or the skill's Agensi listing). Quoting the method with credit is welcome; copying it wholesale as your own is not.
+
+The packaged skills themselves — code, templates and scripts — live with their Agensi listings and carry the license stated in each pack. Each listing page documents its requirements, declared permissions and honest limitations before you pay.
+
 ## How to buy
 
 Every skill runs through [Agensi](https://agensi.io): open the listing, buy,
