@@ -8,6 +8,7 @@ and sold on the [Agensi marketplace](https://agensi.io). This repository is a
 
 | Skill | What it does | Price |
 |---|---|---|
+| [Good Enough, On Purpose](https://agensi.io/skills/good-enough-on-purpose-defensible-ship-it-anyway-calls) | name the delta, declare the threshold before comparing, decide deliberately and log the call with a revisit trigger | $12 |
 | [Agent Build Discipline](https://agensi.io/skills/agent-build-discipline) | One unified loop for agents that build software: session anchors, phase gates, verifiable result contracts, a TDD gate, and a PR risk gate — "done" becomes provable | $19.99 |
 | [Capacitor Fullscreen Alarm Dialog](https://agensi.io/skills/capacitor-fullscreen-alarm-dialog) | A fullscreen alarm dialog that wakes the screen and rides over Do Not Disturb — medical-grade alerts in a Capacitor app | $19.99 |
 | [Atomic Decomposition Proxy](https://agensi.io/skills/atomic-decomposition-proxy) | An OpenAI-compatible proxy that decomposes compound tasks into 3 phases (decompose → execute atomic leaves → synthesize), so one big prompt never has to carry the whole job | $14.99 |
